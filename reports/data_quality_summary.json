@@ -1,0 +1,439 @@
+{
+  "generated_at_utc": "2026-12-31T05:39:15.375122+00:00",
+  "raw_dir": "data/raw",
+  "datasets_found": 10,
+  "live_nav_files_found": 6,
+  "total_rows_across_datasets": 87533,
+  "status": "complete",
+  "datasets": [
+    {
+      "filename": "01_fund_master.csv",
+      "path": "data/raw/01_fund_master.csv",
+      "rows": 40,
+      "columns": 15,
+      "column_names": [
+        "amfi_code",
+        "fund_house",
+        "scheme_name",
+        "category",
+        "sub_category",
+        "plan",
+        "launch_date",
+        "benchmark",
+        "expense_ratio_pct",
+        "exit_load_pct",
+        "min_sip_amount",
+        "min_lumpsum_amount",
+        "fund_manager",
+        "risk_category",
+        "sebi_category_code"
+      ],
+      "dtypes": {
+        "amfi_code": "int64",
+        "fund_house": "str",
+        "scheme_name": "str",
+        "category": "str",
+        "sub_category": "str",
+        "plan": "str",
+        "launch_date": "str",
+        "benchmark": "str",
+        "expense_ratio_pct": "float64",
+        "exit_load_pct": "float64",
+        "min_sip_amount": "int64",
+        "min_lumpsum_amount": "int64",
+        "fund_manager": "str",
+        "risk_category": "str",
+        "sebi_category_code": "str"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "launch_date": {
+          "min": "1996-09-11",
+          "max": "2015-12-28"
+        }
+      },
+      "anomaly_count": 0,
+      "anomalies": []
+    },
+    {
+      "filename": "02_nav_history.csv",
+      "path": "data/raw/02_nav_history.csv",
+      "rows": 46000,
+      "columns": 3,
+      "column_names": [
+        "amfi_code",
+        "date",
+        "nav"
+      ],
+      "dtypes": {
+        "amfi_code": "int64",
+        "date": "str",
+        "nav": "float64"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "date": {
+          "min": "2022-01-03",
+          "max": "2026-05-29"
+        }
+      },
+      "anomaly_count": 1,
+      "anomalies": [
+        {
+          "column": "nav",
+          "check": "extreme_iqr_outliers",
+          "count": 1477,
+          "detail": "Outside [-504.33, 833.84] (3*IQR fence); review before cleaning."
+        }
+      ]
+    },
+    {
+      "filename": "03_aum_by_fund_house.csv",
+      "path": "data/raw/03_aum_by_fund_house.csv",
+      "rows": 90,
+      "columns": 5,
+      "column_names": [
+        "date",
+        "fund_house",
+        "aum_lakh_crore",
+        "aum_crore",
+        "num_schemes"
+      ],
+      "dtypes": {
+        "date": "str",
+        "fund_house": "str",
+        "aum_lakh_crore": "float64",
+        "aum_crore": "int64",
+        "num_schemes": "int64"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "date": {
+          "min": "2022-03-31",
+          "max": "2025-12-31"
+        }
+      },
+      "anomaly_count": 0,
+      "anomalies": []
+    },
+    {
+      "filename": "04_monthly_sip_inflows.csv",
+      "path": "data/raw/04_monthly_sip_inflows.csv",
+      "rows": 48,
+      "columns": 6,
+      "column_names": [
+        "month",
+        "sip_inflow_crore",
+        "active_sip_accounts_crore",
+        "new_sip_accounts_lakh",
+        "sip_aum_lakh_crore",
+        "yoy_growth_pct"
+      ],
+      "dtypes": {
+        "month": "str",
+        "sip_inflow_crore": "int64",
+        "active_sip_accounts_crore": "float64",
+        "new_sip_accounts_lakh": "float64",
+        "sip_aum_lakh_crore": "float64",
+        "yoy_growth_pct": "float64"
+      },
+      "total_missing_cells": 12,
+      "missing_by_column": {
+        "yoy_growth_pct": {
+          "count": 12,
+          "pct": 25.0
+        }
+      },
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "month": {
+          "min": "2022-01-01",
+          "max": "2025-12-01"
+        }
+      },
+      "anomaly_count": 1,
+      "anomalies": [
+        {
+          "column": "new_sip_accounts_lakh",
+          "check": "extreme_iqr_outliers",
+          "count": 1,
+          "detail": "Outside [6.41, 11.92] (3*IQR fence); review before cleaning."
+        }
+      ]
+    },
+    {
+      "filename": "05_category_inflows.csv",
+      "path": "data/raw/05_category_inflows.csv",
+      "rows": 144,
+      "columns": 3,
+      "column_names": [
+        "month",
+        "category",
+        "net_inflow_crore"
+      ],
+      "dtypes": {
+        "month": "str",
+        "category": "str",
+        "net_inflow_crore": "float64"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "month": {
+          "min": "2024-04-01",
+          "max": "2025-03-01"
+        }
+      },
+      "anomaly_count": 1,
+      "anomalies": [
+        {
+          "column": "net_inflow_crore",
+          "check": "extreme_iqr_outliers",
+          "count": 12,
+          "detail": "Outside [-8707.00, 15812.25] (3*IQR fence); review before cleaning."
+        }
+      ]
+    },
+    {
+      "filename": "06_industry_folio_count.csv",
+      "path": "data/raw/06_industry_folio_count.csv",
+      "rows": 21,
+      "columns": 6,
+      "column_names": [
+        "month",
+        "total_folios_crore",
+        "equity_folios_crore",
+        "debt_folios_crore",
+        "hybrid_folios_crore",
+        "others_folios_crore"
+      ],
+      "dtypes": {
+        "month": "str",
+        "total_folios_crore": "float64",
+        "equity_folios_crore": "float64",
+        "debt_folios_crore": "float64",
+        "hybrid_folios_crore": "float64",
+        "others_folios_crore": "float64"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "month": {
+          "min": "2022-01-01",
+          "max": "2025-12-01"
+        }
+      },
+      "anomaly_count": 0,
+      "anomalies": []
+    },
+    {
+      "filename": "07_scheme_performance.csv",
+      "path": "data/raw/07_scheme_performance.csv",
+      "rows": 40,
+      "columns": 19,
+      "column_names": [
+        "amfi_code",
+        "scheme_name",
+        "fund_house",
+        "category",
+        "plan",
+        "return_1yr_pct",
+        "return_3yr_pct",
+        "return_5yr_pct",
+        "benchmark_3yr_pct",
+        "alpha",
+        "beta",
+        "sharpe_ratio",
+        "sortino_ratio",
+        "std_dev_ann_pct",
+        "max_drawdown_pct",
+        "aum_crore",
+        "expense_ratio_pct",
+        "morningstar_rating",
+        "risk_grade"
+      ],
+      "dtypes": {
+        "amfi_code": "int64",
+        "scheme_name": "str",
+        "fund_house": "str",
+        "category": "str",
+        "plan": "str",
+        "return_1yr_pct": "float64",
+        "return_3yr_pct": "float64",
+        "return_5yr_pct": "float64",
+        "benchmark_3yr_pct": "float64",
+        "alpha": "float64",
+        "beta": "float64",
+        "sharpe_ratio": "float64",
+        "sortino_ratio": "float64",
+        "std_dev_ann_pct": "float64",
+        "max_drawdown_pct": "float64",
+        "aum_crore": "int64",
+        "expense_ratio_pct": "float64",
+        "morningstar_rating": "int64",
+        "risk_grade": "str"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {},
+      "anomaly_count": 3,
+      "anomalies": [
+        {
+          "column": "beta",
+          "check": "extreme_iqr_outliers",
+          "count": 6,
+          "detail": "Outside [0.56, 1.33] (3*IQR fence); review before cleaning."
+        },
+        {
+          "column": "sharpe_ratio",
+          "check": "extreme_iqr_outliers",
+          "count": 5,
+          "detail": "Outside [0.51, 1.34] (3*IQR fence); review before cleaning."
+        },
+        {
+          "column": "sortino_ratio",
+          "check": "extreme_iqr_outliers",
+          "count": 4,
+          "detail": "Outside [0.17, 2.74] (3*IQR fence); review before cleaning."
+        }
+      ]
+    },
+    {
+      "filename": "08_investor_transactions.csv",
+      "path": "data/raw/08_investor_transactions.csv",
+      "rows": 32778,
+      "columns": 13,
+      "column_names": [
+        "investor_id",
+        "transaction_date",
+        "amfi_code",
+        "transaction_type",
+        "amount_inr",
+        "state",
+        "city",
+        "city_tier",
+        "age_group",
+        "gender",
+        "annual_income_lakh",
+        "payment_mode",
+        "kyc_status"
+      ],
+      "dtypes": {
+        "investor_id": "str",
+        "transaction_date": "str",
+        "amfi_code": "int64",
+        "transaction_type": "str",
+        "amount_inr": "int64",
+        "state": "str",
+        "city": "str",
+        "city_tier": "str",
+        "age_group": "str",
+        "gender": "str",
+        "annual_income_lakh": "float64",
+        "payment_mode": "str",
+        "kyc_status": "str"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "transaction_date": {
+          "min": "2024-01-01",
+          "max": "2025-05-30"
+        }
+      },
+      "anomaly_count": 0,
+      "anomalies": []
+    },
+    {
+      "filename": "09_portfolio_holdings.csv",
+      "path": "data/raw/09_portfolio_holdings.csv",
+      "rows": 322,
+      "columns": 8,
+      "column_names": [
+        "amfi_code",
+        "stock_symbol",
+        "stock_name",
+        "sector",
+        "weight_pct",
+        "market_value_cr",
+        "current_price_inr",
+        "portfolio_date"
+      ],
+      "dtypes": {
+        "amfi_code": "int64",
+        "stock_symbol": "str",
+        "stock_name": "str",
+        "sector": "str",
+        "weight_pct": "float64",
+        "market_value_cr": "float64",
+        "current_price_inr": "float64",
+        "portfolio_date": "str"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "portfolio_date": {
+          "min": "2025-12-31",
+          "max": "2025-12-31"
+        }
+      },
+      "anomaly_count": 1,
+      "anomalies": [
+        {
+          "column": "weight_pct",
+          "check": "extreme_iqr_outliers",
+          "count": 1,
+          "detail": "Outside [-17.69, 37.62] (3*IQR fence); review before cleaning."
+        }
+      ]
+    },
+    {
+      "filename": "10_benchmark_indices.csv",
+      "path": "data/raw/10_benchmark_indices.csv",
+      "rows": 8050,
+      "columns": 3,
+      "column_names": [
+        "date",
+        "index_name",
+        "close_value"
+      ],
+      "dtypes": {
+        "date": "str",
+        "index_name": "str",
+        "close_value": "float64"
+      },
+      "total_missing_cells": 0,
+      "missing_by_column": {},
+      "duplicate_rows": 0,
+      "duplicate_pct": 0.0,
+      "date_ranges": {
+        "date": {
+          "min": "2022-01-03",
+          "max": "2026-05-29"
+        }
+      },
+      "anomaly_count": 0,
+      "anomalies": []
+    }
+  ]
+}

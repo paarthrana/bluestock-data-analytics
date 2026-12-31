@@ -1,0 +1,86 @@
+{
+  "generated_at_utc": "2026-12-31T05:44:17.480729+00:00",
+  "database_path": "database/bluestock_mf.db",
+  "schema_path": "database/schema.sql",
+  "foreign_key_violations": 0,
+  "all_tables_reconciled": true,
+  "tables": [
+    {
+      "table_name": "dim_fund",
+      "source_file": "01_fund_master.csv",
+      "source_rows": 40,
+      "cleaned_rows": 40,
+      "database_rows": 40,
+      "rejected_rows": 0,
+      "diff_db_minus_cleaned": 0,
+      "reconciled": true,
+      "explanation": "1:1 load of 40 mutual fund schemes."
+    },
+    {
+      "table_name": "dim_date",
+      "source_file": "generated_calendar",
+      "source_rows": 1612,
+      "cleaned_rows": 1612,
+      "database_rows": 1612,
+      "rejected_rows": 0,
+      "diff_db_minus_cleaned": 0,
+      "reconciled": true,
+      "explanation": "Generated full calendar 2022-01-01 to 2026-05-31 covering weekends."
+    },
+    {
+      "table_name": "fact_nav",
+      "source_file": "02_nav_history.csv",
+      "source_rows": 46000,
+      "cleaned_rows": 46000,
+      "database_rows": 46000,
+      "rejected_rows": 0,
+      "diff_db_minus_cleaned": 0,
+      "reconciled": true,
+      "explanation": "1:1 load; 0 business-day gaps, 0 rejected."
+    },
+    {
+      "table_name": "fact_transactions",
+      "source_file": "08_investor_transactions.csv",
+      "source_rows": 32778,
+      "cleaned_rows": 32778,
+      "database_rows": 32778,
+      "rejected_rows": 0,
+      "diff_db_minus_cleaned": 0,
+      "reconciled": true,
+      "explanation": "1:1 load of all valid transactions."
+    },
+    {
+      "table_name": "fact_performance",
+      "source_file": "07_scheme_performance.csv",
+      "source_rows": 40,
+      "cleaned_rows": 40,
+      "database_rows": 40,
+      "rejected_rows": 0,
+      "diff_db_minus_cleaned": 0,
+      "reconciled": true,
+      "explanation": "1:1 load of scheme performance snapshot."
+    },
+    {
+      "table_name": "fact_aum",
+      "source_file": "03_aum_by_fund_house.csv",
+      "source_rows": 90,
+      "cleaned_rows": 90,
+      "database_rows": 90,
+      "rejected_rows": 0,
+      "diff_db_minus_cleaned": 0,
+      "reconciled": true,
+      "explanation": "1:1 load of 9 periodic snapshots x 10 AMCs."
+    },
+    {
+      "table_name": "fact_sip_industry",
+      "source_file": "04_monthly_sip_inflows.csv",
+      "source_rows": 48,
+      "cleaned_rows": 48,
+      "database_rows": 48,
+      "rejected_rows": 0,
+      "diff_db_minus_cleaned": 0,
+      "reconciled": true,
+      "explanation": "1:1 load of 48 monthly industry SIP records."
+    }
+  ]
+}

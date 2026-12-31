@@ -1,0 +1,457 @@
+{
+  "generated_at_utc": "2026-12-31T05:38:12.951369+00:00",
+  "verification_method": [
+    "Independent query against live MFAPI search endpoint (https://api.mfapi.in/mf/search?q=...) for both historical (Top 100 / Bluechip) and renamed (Large Cap) names.",
+    "Direct live metadata lookup against https://api.mfapi.in/mf/{scheme_code} confirming scheme_code, scheme_name, fund_house, scheme_category, isin_growth, and earliest NAV date.",
+    "External cross-check via web search against AMC, Morningstar, Value Research, Advisorkhoj, and registrar/aggregator sources matching scheme code, ISIN, fund house, plan, and Growth option."
+  ],
+  "note_on_urls": "External search redirect URLs returned verbatim from web search citations; domain labels indicate the resolved publisher.",
+  "verified_schemes": {
+    "119018": {
+      "requested_label": "HDFC Top 100 Direct",
+      "original_prompt_code": "125497",
+      "original_code_actual_mfapi_name": "SBI SMALL CAP FUND - Direct Plan - Growth",
+      "fund_master_expected_name": "HDFC Top 100 Fund - Direct Plan - Growth",
+      "verified_mfapi_code": "119018",
+      "verified_mfapi_scheme_name": "HDFC Large Cap Fund - Direct Plan - Growth Option",
+      "fund_house": "HDFC Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "isin_growth": "INF179K01YV8",
+      "rename_note": "HDFC Top 100 Fund (formerly HDFC Top 200 Fund) renamed to HDFC Large Cap Fund.",
+      "verification_status": "VERIFIED",
+      "mfapi_search_query_used": "HDFC Large Cap",
+      "external_sources": [
+        {
+          "publisher": "hdfcfund.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnZuP0adDAwa_YDw-bd4axER3OQ14n1S9NyVFny2h4YmBXurHjA4jfD2U8VV-Ap_6JjngkoMv_gLKVL0qgCbuOQPDgtij_zhsjYV7E9HjVmaHSPisluo08Jz7dI08iqDLapqd5tSaJk0RAlk3yw81G7rn_yR9fmm5l1p9GcnA="
+        },
+        {
+          "publisher": "morningstar.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRgQOeljtLdF8pijLY5qc0Tx8SPoH6m5SMMDlxVbanhhblMp8JPC-If-1MBPAi4NdQ2MBr0cDEUvsPWQIwdonz5LplASpaxW5z8v69QIn1dAeq-__hOSX8kLj9Dz3K-ctuMjIQmKMLMAHUYrZddMzxUkXlpb26SisIGKqORCVeOlqtIG7g2Rr6YtMdgrQKpwCFne4SVXVJVDIZS-NA_yPbVPGbYzw="
+        },
+        {
+          "publisher": "valueresearchonline.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3M1acuLNS80vJr9orUKwZmLwDNCZtfz68k-U5ckcJEDGWs5TiF4mGKDOiFaRVcnzdHLnsd7zdXwDP6dR5w279qgUhRDGlG1y0M0cpQWo4qS6l3LoYX7VmBbCl3rdwwQFNoGZDjLx955NL1OszdnjCtCZl28jTW_qvF9nZkjdmj0Wlgwyzg=="
+        },
+        {
+          "publisher": "advisorkhoj.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9L8Zmz9gz8UQyaeMuTc0nfiOKTyLI8mJL_d0TxvFwym9SK15im8Y6zK06fpuRQ6rrqS6XdJV_EnpLZqvhE8Y4xxORTkd7YZk4i2KL2JWDBTXmz-oLjs8o99igdcf4Fe2Y59XG2IyHf7_4KYWEoDYGRm_r1-puy6kH5yh5uyluhKt5boVbXzCsEA6zFBEYHvwputCuKQ=="
+        }
+      ]
+    },
+    "103504": {
+      "requested_label": "SBI Bluechip",
+      "original_prompt_code": "119551",
+      "original_code_actual_mfapi_name": "Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment",
+      "fund_master_expected_name": "SBI Bluechip Fund - Regular Plan - Growth",
+      "verified_mfapi_code": "103504",
+      "verified_mfapi_scheme_name": "SBI Large Cap Fund - Regular Plan - Growth",
+      "fund_house": "SBI Mutual Fund",
+      "plan": "Regular",
+      "option": "Growth",
+      "isin_growth": "INF200K01180",
+      "rename_note": "SBI Bluechip Fund renamed to SBI Large Cap Fund.",
+      "verification_status": "VERIFIED",
+      "mfapi_search_query_used": "SBI Large Cap",
+      "external_sources": [
+        {
+          "publisher": "sbimf.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlbNKC66FEey3Kwqpw0GJWCKDFXmuGeee4_dvPcrGVJTFdwUXzbJUUQix-4apEhaGg9dJxZe0i_Vi0kN949ES1HdlifyJlGcwq67a9mwEqTVu69A_V1dIOLEiyAmNcyAwj0gDDUHxOdw8OCmP7BZWotKaY7Z6CMNmREeRFyexBBjN7crFpZq53y6jXRF5bg3aPx7EC8-028x5xRLE="
+        },
+        {
+          "publisher": "integrato.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKZJJ934ULIKzmee8LXUV7wxRw-uux2Ljvv9Anl72z4BInPOATsNDTtuxhM9_m9IgL8Ka8zGb0VkcKQYuodrk06V8a-0rIGQjHbbnqAktfNT7eGDyaiKFrPsK-Q8W5qzh41eV9lA=="
+        },
+        {
+          "publisher": "mutualfundskaro.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEItgZ3ns3Pj3ZDEgUHmQ4Ux1WLfD-pBdPN0shq3GUDtwgiR4NtzalQt-FfOKJMB6rafgMag7AZKREL5kND10dczI5SnDVPAi8dhzh1EZhiccdJQeRh2Ci6lhnuzm3MjJxKPW5oUJwz7JteGax4h63cG4N4XcNJde9b2QyPY2pGa8lE4FlJHMQk_dAkGB--AjUr5E9tMs5FwA=="
+        }
+      ]
+    },
+    "108466": {
+      "requested_label": "ICICI Bluechip",
+      "original_prompt_code": "120503",
+      "original_code_actual_mfapi_name": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
+      "fund_master_expected_name": "ICICI Pru Bluechip Fund - Regular - Growth",
+      "verified_mfapi_code": "108466",
+      "verified_mfapi_scheme_name": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Regular Plan - Growth",
+      "fund_house": "ICICI Prudential Mutual Fund",
+      "plan": "Regular",
+      "option": "Growth",
+      "isin_growth": "INF109K01BL4",
+      "rename_note": "MFAPI name explicitly notes erstwhile Bluechip Fund.",
+      "verification_status": "VERIFIED",
+      "mfapi_search_query_used": "ICICI Prudential Bluechip",
+      "external_sources": [
+        {
+          "publisher": "icicipruamc.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1Mwzm_2f2gg3FXu0bgvjbGrHlRGRlp4o-8QftayV3LtSBhDo0sp7-wo_VITr5jl_H9V-46Mk6im5OuHTQd4k9OzTWYnB8qTOwW7RaCbmM2P5h7KatbzytizH4vObOQB-OYGilHsmOrzjEZRyDW5zLV_-x7pWwQqm6e7M_zy9-U9Rrenx4tRcmz9QeG1E="
+        },
+        {
+          "publisher": "morningstar.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH669LUUavdGW1XWp-0RQiaFlKWfUV_DWqerHxoBnaQb9Ip7A2wae5UxvMjYfhX39JEKOEejdWOxGTLLCF_qJUlk3m_D6D8y3yhIViRLPTJBAPnkdsS7aPX6w2fuc1lEt0FoKaB0ttcV-yP1t_JkN5lAAvCxXqJWBgX0PlOH1IirtM7-KV-mVG5iH0PHq98OrUBbW8_bu8-uEinMVriuTb-frH0Hxs="
+        },
+        {
+          "publisher": "adiint.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw5MC1cOJvPvJqHy25ut0y3_GQim37oe1bkz0oqHa9HCT4RuScsjUwJF_78CoQWeV7jS0gHh9PvjuKt_gmr-4Xj5X7pW_HzrqFysQrgxZ-wxjIoALALJxL5qJb7d2g8YD_lq1tOC40gA=="
+        }
+      ]
+    },
+    "106235": {
+      "requested_label": "Nippon Large Cap",
+      "original_prompt_code": "118632",
+      "original_code_actual_mfapi_name": "Nippon India Large Cap Fund - Direct Plan - Growth Option",
+      "fund_master_expected_name": "Nippon India Large Cap Fund - Regular - Growth",
+      "verified_mfapi_code": "106235",
+      "verified_mfapi_scheme_name": "Nippon India Large Cap Fund - Regular Plan - Growth Option",
+      "fund_house": "Nippon India Mutual Fund",
+      "plan": "Regular",
+      "option": "Growth",
+      "isin_growth": "INF204K01562",
+      "rename_note": "Exact scheme identity; original code 118632 was Direct Plan rather than Regular Plan specified in 01_fund_master.csv.",
+      "verification_status": "VERIFIED",
+      "mfapi_search_query_used": "Nippon India Large Cap",
+      "external_sources": [
+        {
+          "publisher": "mfnav.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrrtok6JRpxDAci5uVlTHXWqc3VX6vARNjdBmPKTdEJTK_Pu6oWkOY3HMwwtf_pbJF6sJoluBTl3O0V5dPnH5Qdh71QpOeiAg9aMazgUeVDz0HYHJZ5c0="
+        },
+        {
+          "publisher": "valueresearchonline.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjtSConxBe8aFLfFmpzfdUaIwk635BHZPbwgUjV0iW0jKGrJ9NkVrpQsU3zbuoFwqdAAHOy7F2TxfTkvenstPiK33KpZVrjNMU9lm_S_BkasvbnP9GxZpz6IrGyUBe1HuEQcmBqzetgVbGJV8BQti9zzW_7c9A9b4eMnR3NqUBIFw="
+        }
+      ]
+    },
+    "112277": {
+      "requested_label": "Axis Bluechip",
+      "original_prompt_code": "119092",
+      "original_code_actual_mfapi_name": "HDFC Money Market Fund - Direct Plan - Growth Option",
+      "fund_master_expected_name": "Axis Bluechip Fund - Regular - Growth",
+      "verified_mfapi_code": "112277",
+      "verified_mfapi_scheme_name": "Axis Large Cap Fund - Regular Plan - Growth Option",
+      "fund_house": "Axis Mutual Fund",
+      "plan": "Regular",
+      "option": "Growth",
+      "isin_growth": "INF846K01164",
+      "rename_note": "Axis Bluechip Fund renamed to Axis Large Cap Fund.",
+      "verification_status": "VERIFIED",
+      "mfapi_search_query_used": "Axis Large Cap",
+      "external_sources": [
+        {
+          "publisher": "morningstar.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk8TW4bHMJ9y8m9018AYRwcHE8bBWY-23lOcgjEKjmV1L8HlrjL5oaEy8jg7KipEZ-Oah04CJYaHNofnOacgjYngkIb-rgmIlNIHwnloadpK9Q7zTk6mwpScKqTtDiChpPC9C1eK1oivtfLa8XBuAJKQtjMawnWFeF2Syhy2OO1zIF4VOj03W4IA5vGcw-SU8KwSe6QM_Bg=="
+        },
+        {
+          "publisher": "dezerv.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUwb48A8ooLx4kW1CSMaQL2WVOI9CxddjmdBAu3DTbvcW_n_rmoDdkYmKQTYSORdsXNChRrnkCluea9GSfZ9J_SuYWKptN5EnerxwnlcK4HrQlrzCjYQT7RX_GnIfuZcRY4Q0IIg6scIvyrJ9oLet-wa21uYSObjcNdEh--70fVXSAmEoQshY="
+        },
+        {
+          "publisher": "mutualfundskaro.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlPfgBEMNJFQRvqPKaRB2gu4KU9CevL3XXQSL3dEYNs18Pc4pMTx0mNh4Gg5U7KYWZu9jbghZvGQqEwIcg31G3_8BR75k_dBtmllQG-9Dp57dfHrYX25CskREb6h9fF5XBcqJy3nzRGKXIMLVuXFXdmOSMFV4ReduZ7cd4TmyqjSma9rKOPhy5AXqSgnvVUB_pjXKg1ryY5N2_2aXafSmbJzM="
+        }
+      ]
+    },
+    "114458": {
+      "requested_label": "Kotak Bluechip",
+      "original_prompt_code": "120841",
+      "original_code_actual_mfapi_name": "Quant Mid Cap Fund - Direct Plan - Growth Option",
+      "fund_master_expected_name": "Kotak Bluechip Fund - Regular - Growth",
+      "verified_mfapi_code": "114458",
+      "verified_mfapi_scheme_name": "Kotak Large Cap Fund - Regular Plan - Growth",
+      "fund_house": "Kotak Mahindra Mutual Fund",
+      "plan": "Regular",
+      "option": "Growth",
+      "isin_growth": "INF174K01153",
+      "rename_note": "Kotak Bluechip Fund renamed to Kotak Large Cap Fund.",
+      "verification_status": "VERIFIED",
+      "mfapi_search_query_used": "Kotak Large Cap",
+      "external_sources": [
+        {
+          "publisher": "kotakmf.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb82_ipob_5NP3LVHAJt5Gc8gMeVKYp-WfylWdmVSc-kI3-lSmN4ZKYWvjE3xPjPRgyK5lJvmR4rPpx4UKXz6L04wXRjE20lZUKD_lUUpBPkdVOI8KjNGStcHHbGWgPleMlWH00rn9ZWwXHSfGZ_tbwjjD8ZSp7W6O_aygoRUSi7JwL"
+        },
+        {
+          "publisher": "advisorkhoj.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAL7S3Cnd72TsAv6bUo4plufAIrAUB9HkN6tf39HeMH5P4FjZWIqvQNi2QFKtapJ-ujb_VUoLlnyAK43t_SMYAmOQ6AwMbsltp7-uinYTjvdAsh86P3gvD2e-sYWQN_GiW_yUmrjYFJguW4fYUGP2QnUr4S6q0PKdkqqAgDFxvAF_O3Q=="
+        },
+        {
+          "publisher": "morningstar.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw2Q9ziG1eKm0V13GSGyaIwpsPMtBqlCb6SK3hN1JFY30Qv2u3QHV7Pe9YOtdFlVCJCSdi_Cos1sAisA_o9lA_eJvS9y29nzO-z1ipE00hO69Tn6YOf8rRdVBBtJg1n2kfz_y39QwrNWOy3Zi3OtVF23xrJRwxhWl_tKGTuB1KsdZOcEtVatKD6tcL-aCRd46Z3knp"
+        }
+      ]
+    }
+  },
+  "raw_mfapi_search_results": {
+    "HDFC Top 100": [],
+    "HDFC Large Cap": [
+      {
+        "schemeCode": 103468,
+        "schemeName": "HDFC Focused Large-Cap Fund-Dividend"
+      },
+      {
+        "schemeCode": 103469,
+        "schemeName": "HDFC Focused Large-Cap Fund-Growth"
+      },
+      {
+        "schemeCode": 118926,
+        "schemeName": "HDFC Focused Large-Cap Fund -Direct Plan - Dividend Option"
+      },
+      {
+        "schemeCode": 118927,
+        "schemeName": "HDFC Focused Large-Cap Fund -Direct Plan - Growth Option"
+      },
+      {
+        "schemeCode": 102000,
+        "schemeName": "HDFC Large Cap Fund - Regular Plan - Growth Option"
+      },
+      {
+        "schemeCode": 102001,
+        "schemeName": "HDFC Large Cap Fund - Regular Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 119017,
+        "schemeName": "HDFC Large Cap Fund - Direct Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 119018,
+        "schemeName": "HDFC Large Cap Fund - Direct Plan - Growth Option"
+      },
+      {
+        "schemeCode": 130496,
+        "schemeName": "HDFC Large & Mid Cap Fund - Regular Plan - Growth Option"
+      },
+      {
+        "schemeCode": 130497,
+        "schemeName": "HDFC Large & Mid Cap Fund - Regular Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 130498,
+        "schemeName": "HDFC Large & Mid Cap Fund - Direct Plan - Growth Option"
+      },
+      {
+        "schemeCode": 130499,
+        "schemeName": "HDFC Large & Mid Cap Fund - Direct Plan - IDCW Option"
+      }
+    ],
+    "SBI Bluechip": [],
+    "SBI Large Cap": [
+      {
+        "schemeCode": 103504,
+        "schemeName": "SBI Large Cap Fund - Regular Plan - Growth"
+      },
+      {
+        "schemeCode": 103616,
+        "schemeName": "SBI Large Cap Fund - Regular Plan - IDCW"
+      },
+      {
+        "schemeCode": 119585,
+        "schemeName": "SBI Large Cap Fund - Direct Plan - IDCW"
+      },
+      {
+        "schemeCode": 119598,
+        "schemeName": "SBI Large Cap Fund - Direct Plan - Growth"
+      }
+    ],
+    "ICICI Prudential Bluechip": [
+      {
+        "schemeCode": 120186,
+        "schemeName": "ICICI Prudential US Bluechip Equity Fund - Direct Plan - Growth"
+      },
+      {
+        "schemeCode": 120185,
+        "schemeName": "ICICI Prudential US Bluechip Equity Fund - Direct Plan - IDCW"
+      },
+      {
+        "schemeCode": 117620,
+        "schemeName": "ICICI Prudential US Bluechip Equity Fund - Regular Plan - Growth"
+      },
+      {
+        "schemeCode": 117619,
+        "schemeName": "ICICI Prudential US Bluechip Equity Fund - Regular Plan - IDCW"
+      },
+      {
+        "schemeCode": 108467,
+        "schemeName": "ICICI Prudential Bluechip Fund - Institutional Option - I - Growth"
+      },
+      {
+        "schemeCode": 108465,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Regular Plan - IDCW"
+      },
+      {
+        "schemeCode": 108466,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Regular Plan - Growth"
+      },
+      {
+        "schemeCode": 120585,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - IDCW"
+      },
+      {
+        "schemeCode": 120586,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth"
+      }
+    ],
+    "ICICI Prudential Large Cap": [
+      {
+        "schemeCode": 100350,
+        "schemeName": "ICICI Prudential Large & Mid Cap Fund - Institutional Option - I - Growth"
+      },
+      {
+        "schemeCode": 100348,
+        "schemeName": "ICICI Prudential Large & Mid Cap Fund - Regular Plan - IDCW"
+      },
+      {
+        "schemeCode": 100349,
+        "schemeName": "ICICI Prudential Large & Mid Cap Fund - Regular Plan - Growth"
+      },
+      {
+        "schemeCode": 108465,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Regular Plan - IDCW"
+      },
+      {
+        "schemeCode": 108466,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Regular Plan - Growth"
+      },
+      {
+        "schemeCode": 120585,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - IDCW"
+      },
+      {
+        "schemeCode": 120586,
+        "schemeName": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth"
+      },
+      {
+        "schemeCode": 120596,
+        "schemeName": "ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth"
+      },
+      {
+        "schemeCode": 120597,
+        "schemeName": "ICICI Prudential Large & Mid Cap Fund - Direct Plan - IDCW"
+      }
+    ],
+    "Nippon India Large Cap": [
+      {
+        "schemeCode": 106238,
+        "schemeName": "Nippon India Large Cap Fund-Institutional Plan Growth Plan Bonus Option"
+      },
+      {
+        "schemeCode": 100378,
+        "schemeName": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 100379,
+        "schemeName": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - Bonus Option"
+      },
+      {
+        "schemeCode": 100380,
+        "schemeName": "Nippon India Vision Large & Mid Cap Fund - Regular Plan - GROWTH Option"
+      },
+      {
+        "schemeCode": 106235,
+        "schemeName": "Nippon India Large Cap Fund - Regular Plan - Growth Option"
+      },
+      {
+        "schemeCode": 106236,
+        "schemeName": "Nippon India Large Cap Fund - Regular Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 106240,
+        "schemeName": "Nippon India Large Cap Fund - Regular Plan - Bonus Option"
+      },
+      {
+        "schemeCode": 118632,
+        "schemeName": "Nippon India Large Cap Fund - Direct Plan - Growth Option"
+      },
+      {
+        "schemeCode": 118633,
+        "schemeName": "Nippon India Large Cap Fund - Direct Plan - Bonus Option"
+      },
+      {
+        "schemeCode": 118634,
+        "schemeName": "Nippon India Large Cap Fund - Direct Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 118675,
+        "schemeName": "Nippon India Vision Large & Mid Cap Fund - Direct Plan - Bonus Option"
+      },
+      {
+        "schemeCode": 118676,
+        "schemeName": "Nippon India Vision Large & Mid Cap Fund - Direct Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 118678,
+        "schemeName": "Nippon India Vision Large & Mid Cap Fund - Direct Plan - Growth Option"
+      }
+    ],
+    "Axis Bluechip": [],
+    "Axis Large Cap": [
+      {
+        "schemeCode": 145112,
+        "schemeName": "Axis Large & Mid Cap Fund - Regular Plan - Growth Option"
+      },
+      {
+        "schemeCode": 145111,
+        "schemeName": "Axis Large & Mid Cap Fund - Regular Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 145110,
+        "schemeName": "Axis Large & Mid Cap Fund - Direct Plan - Growth Option"
+      },
+      {
+        "schemeCode": 145109,
+        "schemeName": "Axis Large & Mid Cap Fund - Direct Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 112277,
+        "schemeName": "Axis Large Cap Fund - Regular Plan - Growth Option"
+      },
+      {
+        "schemeCode": 112278,
+        "schemeName": "Axis Large Cap Fund - Regular Plan - IDCW Option"
+      },
+      {
+        "schemeCode": 120465,
+        "schemeName": "Axis Large Cap Fund - Direct Plan - Growth Option"
+      },
+      {
+        "schemeCode": 120466,
+        "schemeName": "Axis Large Cap Fund - Direct Plan - IDCW Option"
+      }
+    ],
+    "Kotak Bluechip": [],
+    "Kotak Large Cap": [
+      {
+        "schemeCode": 103233,
+        "schemeName": "Kotak Large & Mid Cap Fund - Regular Plan - IDCW"
+      },
+      {
+        "schemeCode": 103234,
+        "schemeName": "Kotak Large & Mid Cap Fund - Regular Plan - Growth"
+      },
+      {
+        "schemeCode": 114457,
+        "schemeName": "Kotak Large Cap Fund - Regular Plan - Payout of Income Distribution cum capital withdrawal option"
+      },
+      {
+        "schemeCode": 114458,
+        "schemeName": "Kotak Large Cap Fund - Regular Plan - Growth"
+      },
+      {
+        "schemeCode": 120152,
+        "schemeName": "Kotak Large Cap Fund - Direct Plan - Growth"
+      },
+      {
+        "schemeCode": 120153,
+        "schemeName": "Kotak Large Cap Fund - Direct Plan - Payout of Income Distribution cum capital withdrawal option"
+      },
+      {
+        "schemeCode": 120157,
+        "schemeName": "Kotak Large & Mid Cap Fund - Direct Plan - IDCW"
+      },
+      {
+        "schemeCode": 120158,
+        "schemeName": "Kotak Large & Mid Cap Fund - Direct Plan - Growth"
+      }
+    ]
+  }
+}

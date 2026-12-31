@@ -1,0 +1,549 @@
+[
+  {
+    "query": "Q1: Top 5 Funds by AUM",
+    "row_count": 5,
+    "sample_rows": [
+      {
+        "amfi_code": "148568",
+        "scheme_name": "Mirae Asset Emerging Bluechip Fund - Regular - Growth",
+        "fund_house": "Mirae Asset MF",
+        "category": "Equity",
+        "sub_category": "Large & Mid Cap",
+        "plan": "Regular",
+        "aum_crore": 49046.0,
+        "expense_ratio_pct": 1.52,
+        "return_3yr_pct": 14.56
+      },
+      {
+        "amfi_code": "120842",
+        "scheme_name": "Kotak Emerging Equity Fund - Regular - Growth",
+        "fund_house": "Kotak Mahindra MF",
+        "category": "Equity",
+        "sub_category": "Mid Cap",
+        "plan": "Regular",
+        "aum_crore": 47469.0,
+        "expense_ratio_pct": 1.56,
+        "return_3yr_pct": 18.23
+      },
+      {
+        "amfi_code": "118634",
+        "scheme_name": "Nippon India Small Cap Fund - Regular - Growth",
+        "fund_house": "Nippon India MF",
+        "category": "Equity",
+        "sub_category": "Small Cap",
+        "plan": "Regular",
+        "aum_crore": 43630.0,
+        "expense_ratio_pct": 1.53,
+        "return_3yr_pct": 20.15
+      },
+      {
+        "amfi_code": "149322",
+        "scheme_name": "DSP Top 100 Equity Fund - Regular - Growth",
+        "fund_house": "DSP Mutual Fund",
+        "category": "Equity",
+        "sub_category": "Large Cap",
+        "plan": "Regular",
+        "aum_crore": 41828.0,
+        "expense_ratio_pct": 1.54,
+        "return_3yr_pct": 12.82
+      },
+      {
+        "amfi_code": "102886",
+        "scheme_name": "UTI Mid Cap Fund - Regular - Growth",
+        "fund_house": "UTI Mutual Fund",
+        "category": "Equity",
+        "sub_category": "Mid Cap",
+        "plan": "Regular",
+        "aum_crore": 41728.0,
+        "expense_ratio_pct": 1.51,
+        "return_3yr_pct": 15.61
+      }
+    ]
+  },
+  {
+    "query": "Q2: Average NAV per Month",
+    "row_count": 53,
+    "sample_rows": [
+      {
+        "year_month": "2022-01",
+        "nav_observations": 840,
+        "scheme_count": 40,
+        "avg_nav_across_schemes": 207.06,
+        "min_nav": 26.14,
+        "max_nav": 3202.08,
+        "imputed_rows": 0
+      },
+      {
+        "year_month": "2022-02",
+        "nav_observations": 800,
+        "scheme_count": 40,
+        "avg_nav_across_schemes": 207.72,
+        "min_nav": 26.21,
+        "max_nav": 3220.3,
+        "imputed_rows": 0
+      },
+      {
+        "year_month": "2022-03",
+        "nav_observations": 920,
+        "scheme_count": 40,
+        "avg_nav_across_schemes": 209.69,
+        "min_nav": 26.59,
+        "max_nav": 3250.79,
+        "imputed_rows": 0
+      },
+      {
+        "year_month": "2022-04",
+        "nav_observations": 840,
+        "scheme_count": 40,
+        "avg_nav_across_schemes": 211.83,
+        "min_nav": 26.79,
+        "max_nav": 3266.08,
+        "imputed_rows": 0
+      },
+      {
+        "year_month": "2022-05",
+        "nav_observations": 880,
+        "scheme_count": 40,
+        "avg_nav_across_schemes": 212.73,
+        "min_nav": 27.1,
+        "max_nav": 3279.83,
+        "imputed_rows": 0
+      }
+    ]
+  },
+  {
+    "query": "Q3: SIP Year-over-Year Growth",
+    "row_count": 48,
+    "sample_rows": [
+      {
+        "month": "2022-01",
+        "sip_inflow_crore": 11517.0,
+        "prev_year_sip_inflow_crore": null,
+        "source_yoy_growth_pct": null,
+        "sql_computed_yoy_growth_pct": null,
+        "active_sip_accounts_crore": 4.91,
+        "sip_aum_lakh_crore": 4.8
+      },
+      {
+        "month": "2022-02",
+        "sip_inflow_crore": 11438.0,
+        "prev_year_sip_inflow_crore": null,
+        "source_yoy_growth_pct": null,
+        "sql_computed_yoy_growth_pct": null,
+        "active_sip_accounts_crore": 4.93,
+        "sip_aum_lakh_crore": 4.85
+      },
+      {
+        "month": "2022-03",
+        "sip_inflow_crore": 12328.0,
+        "prev_year_sip_inflow_crore": null,
+        "source_yoy_growth_pct": null,
+        "sql_computed_yoy_growth_pct": null,
+        "active_sip_accounts_crore": 5.09,
+        "sip_aum_lakh_crore": 5.01
+      },
+      {
+        "month": "2022-04",
+        "sip_inflow_crore": 11863.0,
+        "prev_year_sip_inflow_crore": null,
+        "source_yoy_growth_pct": null,
+        "sql_computed_yoy_growth_pct": null,
+        "active_sip_accounts_crore": 5.48,
+        "sip_aum_lakh_crore": 5.12
+      },
+      {
+        "month": "2022-05",
+        "sip_inflow_crore": 12286.0,
+        "prev_year_sip_inflow_crore": null,
+        "source_yoy_growth_pct": null,
+        "sql_computed_yoy_growth_pct": null,
+        "active_sip_accounts_crore": 5.55,
+        "sip_aum_lakh_crore": 5.15
+      }
+    ]
+  },
+  {
+    "query": "Q4: Transactions Grouped by State",
+    "row_count": 12,
+    "sample_rows": [
+      {
+        "state": "Punjab",
+        "total_transactions": 2965,
+        "unique_investors": 441,
+        "total_amount_inr": 315780459.0,
+        "avg_ticket_inr": 106502.68,
+        "t30_tx_pct": 48.47,
+        "kyc_verified_pct": 90.56
+      },
+      {
+        "state": "Tamil Nadu",
+        "total_transactions": 2806,
+        "unique_investors": 425,
+        "total_amount_inr": 315177237.0,
+        "avg_ticket_inr": 112322.61,
+        "t30_tx_pct": 47.33,
+        "kyc_verified_pct": 92.48
+      },
+      {
+        "state": "Madhya Pradesh",
+        "total_transactions": 2931,
+        "unique_investors": 441,
+        "total_amount_inr": 308312493.0,
+        "avg_ticket_inr": 105190.21,
+        "t30_tx_pct": 47.7,
+        "kyc_verified_pct": 92.29
+      },
+      {
+        "state": "Rajasthan",
+        "total_transactions": 2577,
+        "unique_investors": 413,
+        "total_amount_inr": 298645822.0,
+        "avg_ticket_inr": 115888.95,
+        "t30_tx_pct": 52.54,
+        "kyc_verified_pct": 91.27
+      },
+      {
+        "state": "Gujarat",
+        "total_transactions": 2780,
+        "unique_investors": 433,
+        "total_amount_inr": 298358940.0,
+        "avg_ticket_inr": 107323.36,
+        "t30_tx_pct": 100.0,
+        "kyc_verified_pct": 92.99
+      }
+    ]
+  },
+  {
+    "query": "Q5: Funds with Expense Ratio Below 1%",
+    "row_count": 14,
+    "sample_rows": [
+      {
+        "amfi_code": "118636",
+        "scheme_name": "Nippon India Gilt Securities Fund - Regular - Growth",
+        "fund_house": "Nippon India MF",
+        "category": "Debt",
+        "sub_category": "Gilt",
+        "plan": "Regular",
+        "expense_ratio_pct": 0.55,
+        "aum_crore": 30030.0,
+        "return_3yr_pct": 5.31,
+        "sharpe_ratio": 1.33
+      },
+      {
+        "amfi_code": "100025",
+        "scheme_name": "HDFC Short Term Debt Fund - Regular - Growth",
+        "fund_house": "HDFC Mutual Fund",
+        "category": "Debt",
+        "sub_category": "Short Duration",
+        "plan": "Regular",
+        "expense_ratio_pct": 0.56,
+        "aum_crore": 27953.0,
+        "return_3yr_pct": 7.37,
+        "sharpe_ratio": 1.84
+      },
+      {
+        "amfi_code": "120844",
+        "scheme_name": "Kotak Liquid Fund - Regular - Growth",
+        "fund_house": "Kotak Mahindra MF",
+        "category": "Debt",
+        "sub_category": "Liquid",
+        "plan": "Regular",
+        "expense_ratio_pct": 0.6,
+        "aum_crore": 27623.0,
+        "return_3yr_pct": 6.18,
+        "sharpe_ratio": 6.18
+      },
+      {
+        "amfi_code": "119552",
+        "scheme_name": "SBI Bluechip Fund - Direct Plan - Growth",
+        "fund_house": "SBI Mutual Fund",
+        "category": "Equity",
+        "sub_category": "Large Cap",
+        "plan": "Direct",
+        "expense_ratio_pct": 0.66,
+        "aum_crore": 1231.0,
+        "return_3yr_pct": 11.3,
+        "sharpe_ratio": 0.81
+      },
+      {
+        "amfi_code": "118633",
+        "scheme_name": "Nippon India Large Cap Fund - Direct - Growth",
+        "fund_house": "Nippon India MF",
+        "category": "Equity",
+        "sub_category": "Large Cap",
+        "plan": "Direct",
+        "expense_ratio_pct": 0.72,
+        "aum_crore": 39475.0,
+        "return_3yr_pct": 12.33,
+        "sharpe_ratio": 0.88
+      }
+    ]
+  },
+  {
+    "query": "Q6: Monthly AUM Trends (Periodic Fund-House Snapshots + Industry Caveat)",
+    "row_count": 9,
+    "sample_rows": [
+      {
+        "year_month": "2022-03",
+        "snapshot_date": "2022-03-31",
+        "amc_count": 10,
+        "total_aum_lakh_crore": 30.18,
+        "total_aum_crore": 3018000.0,
+        "total_schemes_reported": 1522
+      },
+      {
+        "year_month": "2022-09",
+        "snapshot_date": "2022-09-30",
+        "amc_count": 10,
+        "total_aum_lakh_crore": 30.9,
+        "total_aum_crore": 3090000.0,
+        "total_schemes_reported": 1522
+      },
+      {
+        "year_month": "2023-03",
+        "snapshot_date": "2023-03-31",
+        "amc_count": 10,
+        "total_aum_lakh_crore": 32.35,
+        "total_aum_crore": 3235000.0,
+        "total_schemes_reported": 1522
+      },
+      {
+        "year_month": "2023-09",
+        "snapshot_date": "2023-09-30",
+        "amc_count": 10,
+        "total_aum_lakh_crore": 37.42,
+        "total_aum_crore": 3742000.0,
+        "total_schemes_reported": 1522
+      },
+      {
+        "year_month": "2024-03",
+        "snapshot_date": "2024-03-31",
+        "amc_count": 10,
+        "total_aum_lakh_crore": 43.75,
+        "total_aum_crore": 4375000.0,
+        "total_schemes_reported": 1522
+      }
+    ]
+  },
+  {
+    "query": "Q7: Top 10 Funds by 3-Year Return (with Alpha & Risk-Adjusted Metrics)",
+    "row_count": 10,
+    "sample_rows": [
+      {
+        "amfi_code": "119598",
+        "scheme_name": "SBI Small Cap Fund - Regular Plan - Growth",
+        "fund_house": "SBI Mutual Fund",
+        "sub_category": "Small Cap",
+        "plan": "Regular",
+        "return_3yr_pct": 23.39,
+        "benchmark_3yr_pct": 22.16,
+        "alpha": 1.23,
+        "sharpe_ratio": 0.94,
+        "max_drawdown_pct": -13.35
+      },
+      {
+        "amfi_code": "119599",
+        "scheme_name": "SBI Small Cap Fund - Direct Plan - Growth",
+        "fund_house": "SBI Mutual Fund",
+        "sub_category": "Small Cap",
+        "plan": "Direct",
+        "return_3yr_pct": 23.14,
+        "benchmark_3yr_pct": 22.01,
+        "alpha": 1.13,
+        "sharpe_ratio": 0.93,
+        "max_drawdown_pct": -24.78
+      },
+      {
+        "amfi_code": "101207",
+        "scheme_name": "ABSL Small Cap Fund - Regular - Growth",
+        "fund_house": "Aditya Birla Sun Life MF",
+        "sub_category": "Small Cap",
+        "plan": "Regular",
+        "return_3yr_pct": 22.38,
+        "benchmark_3yr_pct": 20.54,
+        "alpha": 1.84,
+        "sharpe_ratio": 0.9,
+        "max_drawdown_pct": -23.61
+      },
+      {
+        "amfi_code": "119095",
+        "scheme_name": "Axis Small Cap Fund - Regular - Growth",
+        "fund_house": "Axis Mutual Fund",
+        "sub_category": "Small Cap",
+        "plan": "Regular",
+        "return_3yr_pct": 20.98,
+        "benchmark_3yr_pct": 20.47,
+        "alpha": 0.51,
+        "sharpe_ratio": 0.84,
+        "max_drawdown_pct": -14.45
+      },
+      {
+        "amfi_code": "118634",
+        "scheme_name": "Nippon India Small Cap Fund - Regular - Growth",
+        "fund_house": "Nippon India MF",
+        "sub_category": "Small Cap",
+        "plan": "Regular",
+        "return_3yr_pct": 20.15,
+        "benchmark_3yr_pct": 19.35,
+        "alpha": 0.8,
+        "sharpe_ratio": 0.81,
+        "max_drawdown_pct": -30.87
+      }
+    ]
+  },
+  {
+    "query": "Q8: Fund-House-Wise Scheme Distribution & Average Expense Ratio",
+    "row_count": 10,
+    "sample_rows": [
+      {
+        "fund_house": "Nippon India MF",
+        "scheme_count": 5,
+        "equity_schemes": 4,
+        "debt_schemes": 1,
+        "direct_plans": 2,
+        "regular_plans": 3,
+        "avg_expense_ratio_pct": 1.04,
+        "total_tracked_aum_crore": 154328.0
+      },
+      {
+        "fund_house": "ICICI Prudential MF",
+        "scheme_count": 5,
+        "equity_schemes": 4,
+        "debt_schemes": 1,
+        "direct_plans": 1,
+        "regular_plans": 4,
+        "avg_expense_ratio_pct": 1.15,
+        "total_tracked_aum_crore": 120241.0
+      },
+      {
+        "fund_house": "SBI Mutual Fund",
+        "scheme_count": 5,
+        "equity_schemes": 4,
+        "debt_schemes": 1,
+        "direct_plans": 2,
+        "regular_plans": 3,
+        "avg_expense_ratio_pct": 1.02,
+        "total_tracked_aum_crore": 94940.0
+      },
+      {
+        "fund_house": "HDFC Mutual Fund",
+        "scheme_count": 5,
+        "equity_schemes": 4,
+        "debt_schemes": 1,
+        "direct_plans": 2,
+        "regular_plans": 3,
+        "avg_expense_ratio_pct": 1.04,
+        "total_tracked_aum_crore": 86975.0
+      },
+      {
+        "fund_house": "Kotak Mahindra MF",
+        "scheme_count": 4,
+        "equity_schemes": 3,
+        "debt_schemes": 1,
+        "direct_plans": 0,
+        "regular_plans": 4,
+        "avg_expense_ratio_pct": 1.3,
+        "total_tracked_aum_crore": 145689.0
+      }
+    ]
+  },
+  {
+    "query": "Q9: Transaction-Type Distribution & Value Share",
+    "row_count": 3,
+    "sample_rows": [
+      {
+        "transaction_type": "SIP",
+        "tx_count": 19716,
+        "tx_count_share_pct": 60.15,
+        "total_amount_inr": 217233491.0,
+        "amount_share_pct": 6.17,
+        "avg_ticket_inr": 11018.13,
+        "kyc_verified_pct": 91.96
+      },
+      {
+        "transaction_type": "Lumpsum",
+        "tx_count": 8095,
+        "tx_count_share_pct": 24.7,
+        "total_amount_inr": 2059821448.0,
+        "amount_share_pct": 58.49,
+        "avg_ticket_inr": 254456.02,
+        "kyc_verified_pct": 91.74
+      },
+      {
+        "transaction_type": "Redemption",
+        "tx_count": 4967,
+        "tx_count_share_pct": 15.15,
+        "total_amount_inr": 1244525491.0,
+        "amount_share_pct": 35.34,
+        "avg_ticket_inr": 250558.79,
+        "kyc_verified_pct": 92.39
+      }
+    ]
+  },
+  {
+    "query": "Q10: Risk-Grade-Wise Fund Performance Summary",
+    "row_count": 5,
+    "sample_rows": [
+      {
+        "risk_grade": "Very High",
+        "scheme_count": 6,
+        "avg_return_1yr_pct": 22.26,
+        "avg_return_3yr_pct": 21.69,
+        "avg_return_5yr_pct": 21.9,
+        "avg_sharpe_ratio": 0.87,
+        "avg_sortino_ratio": 1.38,
+        "avg_std_dev_ann_pct": 25.0,
+        "avg_max_drawdown_pct": -20.68,
+        "avg_expense_ratio_pct": 1.35
+      },
+      {
+        "risk_grade": "High",
+        "scheme_count": 8,
+        "avg_return_1yr_pct": 15.38,
+        "avg_return_3yr_pct": 16.21,
+        "avg_return_5yr_pct": 17.11,
+        "avg_sharpe_ratio": 0.86,
+        "avg_sortino_ratio": 1.31,
+        "avg_std_dev_ann_pct": 18.75,
+        "avg_max_drawdown_pct": -23.13,
+        "avg_expense_ratio_pct": 1.4
+      },
+      {
+        "risk_grade": "Moderately High",
+        "scheme_count": 4,
+        "avg_return_1yr_pct": 16.19,
+        "avg_return_3yr_pct": 15.08,
+        "avg_return_5yr_pct": 14.39,
+        "avg_sharpe_ratio": 0.96,
+        "avg_sortino_ratio": 1.5,
+        "avg_std_dev_ann_pct": 15.75,
+        "avg_max_drawdown_pct": -21.67,
+        "avg_expense_ratio_pct": 1.5
+      },
+      {
+        "risk_grade": "Moderate",
+        "scheme_count": 16,
+        "avg_return_1yr_pct": 13.5,
+        "avg_return_3yr_pct": 12.85,
+        "avg_return_5yr_pct": 13.13,
+        "avg_sharpe_ratio": 0.93,
+        "avg_sortino_ratio": 1.41,
+        "avg_std_dev_ann_pct": 13.88,
+        "avg_max_drawdown_pct": -21.97,
+        "avg_expense_ratio_pct": 1.26
+      },
+      {
+        "risk_grade": "Low",
+        "scheme_count": 6,
+        "avg_return_1yr_pct": 6.28,
+        "avg_return_3yr_pct": 6.29,
+        "avg_return_5yr_pct": 7.45,
+        "avg_sharpe_ratio": 3.95,
+        "avg_sortino_ratio": 6.02,
+        "avg_std_dev_ann_pct": 2.25,
+        "avg_max_drawdown_pct": -3.44,
+        "avg_expense_ratio_pct": 0.67
+      }
+    ]
+  }
+]

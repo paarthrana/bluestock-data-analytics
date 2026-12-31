@@ -1,0 +1,142 @@
+{
+  "source_file": "01_fund_master.csv",
+  "generated_at_utc": "2026-12-31T05:39:15.375999+00:00",
+  "total_schemes": 40,
+  "columns_detected": [
+    "amfi_code",
+    "fund_house",
+    "scheme_name",
+    "category",
+    "sub_category",
+    "plan",
+    "launch_date",
+    "benchmark",
+    "expense_ratio_pct",
+    "exit_load_pct",
+    "min_sip_amount",
+    "min_lumpsum_amount",
+    "fund_manager",
+    "risk_category",
+    "sebi_category_code"
+  ],
+  "mapped_columns": {
+    "amfi_code": "amfi_code",
+    "fund_house": "fund_house",
+    "category": "category",
+    "sub_category": "sub_category",
+    "risk_grade": "risk_category",
+    "plan": "plan",
+    "expense_ratio": "expense_ratio_pct"
+  },
+  "unique_fund_houses": [
+    "Aditya Birla Sun Life MF",
+    "Axis Mutual Fund",
+    "DSP Mutual Fund",
+    "HDFC Mutual Fund",
+    "ICICI Prudential MF",
+    "Kotak Mahindra MF",
+    "Mirae Asset MF",
+    "Nippon India MF",
+    "SBI Mutual Fund",
+    "UTI Mutual Fund"
+  ],
+  "unique_categories": [
+    "Debt",
+    "Equity"
+  ],
+  "unique_subcategories": [
+    "ELSS",
+    "Flexi Cap",
+    "Gilt",
+    "Index",
+    "Index/ETF",
+    "Large & Mid Cap",
+    "Large Cap",
+    "Liquid",
+    "Mid Cap",
+    "Short Duration",
+    "Small Cap",
+    "Value"
+  ],
+  "unique_risk_grades": [
+    "High",
+    "Low",
+    "Moderate",
+    "Moderately High",
+    "Very High"
+  ],
+  "scheme_counts_per_fund_house": {
+    "SBI Mutual Fund": 5,
+    "HDFC Mutual Fund": 5,
+    "ICICI Prudential MF": 5,
+    "Nippon India MF": 5,
+    "Kotak Mahindra MF": 4,
+    "Axis Mutual Fund": 4,
+    "Aditya Birla Sun Life MF": 3,
+    "UTI Mutual Fund": 3,
+    "Mirae Asset MF": 3,
+    "DSP Mutual Fund": 3
+  },
+  "scheme_counts_by_category": {
+    "Equity": 34,
+    "Debt": 6
+  },
+  "scheme_counts_by_subcategory": {
+    "Large Cap": 14,
+    "Mid Cap": 7,
+    "Small Cap": 6,
+    "Liquid": 3,
+    "Gilt": 2,
+    "Flexi Cap": 2,
+    "Short Duration": 1,
+    "Value": 1,
+    "Index/ETF": 1,
+    "Index": 1,
+    "Large & Mid Cap": 1,
+    "ELSS": 1
+  },
+  "scheme_counts_by_risk_grade": {
+    "Moderate": 16,
+    "High": 8,
+    "Very High": 6,
+    "Low": 6,
+    "Moderately High": 4
+  },
+  "scheme_counts_by_plan": {
+    "Regular": 32,
+    "Direct": 8
+  },
+  "amfi_code_structure": {
+    "column": "amfi_code",
+    "raw_dtype": "int64",
+    "total_records": 40,
+    "null_count": 0,
+    "unique_count": 40,
+    "duplicate_count": 0,
+    "all_digits": true,
+    "length_distribution": {
+      "6": 40
+    },
+    "min_code": "100016",
+    "max_code": "149324",
+    "leading_zero_count": 0,
+    "sample_codes": [
+      "119551",
+      "119552",
+      "119598",
+      "119599",
+      "119120",
+      "100016",
+      "125497",
+      "100033",
+      "125498",
+      "100025"
+    ]
+  },
+  "expense_ratio_stats": {
+    "min": 0.55,
+    "median": 1.425,
+    "mean": 1.237,
+    "max": 1.64
+  }
+}

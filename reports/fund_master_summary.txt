@@ -1,0 +1,60 @@
+Bluestock Fintech — Fund Master Exploration Report
+============================================================
+Source File      : 01_fund_master.csv
+Generated (UTC)  : 2026-12-31T05:39:15.375999+00:00
+Total Schemes    : 40
+Columns Detected : amfi_code, fund_house, scheme_name, category, sub_category, plan, launch_date, benchmark, expense_ratio_pct, exit_load_pct, min_sip_amount, min_lumpsum_amount, fund_manager, risk_category, sebi_category_code
+Column Mapping   : {"amfi_code": "amfi_code", "fund_house": "fund_house", "category": "category", "sub_category": "sub_category", "risk_grade": "risk_category", "plan": "plan", "expense_ratio": "expense_ratio_pct"}
+
+Unique Fund Houses (10):
+  - SBI Mutual Fund: 5 schemes
+  - HDFC Mutual Fund: 5 schemes
+  - ICICI Prudential MF: 5 schemes
+  - Nippon India MF: 5 schemes
+  - Kotak Mahindra MF: 4 schemes
+  - Axis Mutual Fund: 4 schemes
+  - Aditya Birla Sun Life MF: 3 schemes
+  - UTI Mutual Fund: 3 schemes
+  - Mirae Asset MF: 3 schemes
+  - DSP Mutual Fund: 3 schemes
+
+Scheme Counts by Category (2):
+  - Equity: 34 schemes
+  - Debt: 6 schemes
+
+Scheme Counts by Subcategory (12):
+  - Large Cap: 14 schemes
+  - Mid Cap: 7 schemes
+  - Small Cap: 6 schemes
+  - Liquid: 3 schemes
+  - Gilt: 2 schemes
+  - Flexi Cap: 2 schemes
+  - Short Duration: 1 schemes
+  - Value: 1 schemes
+  - Index/ETF: 1 schemes
+  - Index: 1 schemes
+  - Large & Mid Cap: 1 schemes
+  - ELSS: 1 schemes
+
+Scheme Counts by Risk Grade (5):
+  - Moderate: 16 schemes
+  - High: 8 schemes
+  - Very High: 6 schemes
+  - Low: 6 schemes
+  - Moderately High: 4 schemes
+
+Scheme Counts by Plan:
+  - Regular: 32 schemes
+  - Direct: 8 schemes
+
+AMFI Scheme Code Structure:
+  - Column             : amfi_code (raw dtype: int64)
+  - Unique Codes       : 40 / 40
+  - Null / Duplicates  : 0 null, 0 duplicate
+  - All Numeric Digits : True
+  - Length Distribution: {'6': 40}
+  - Min / Max Code     : 100016 / 149324
+  - Leading Zeros      : 0
+  - Sample Codes       : 119551, 119552, 119598, 119599, 119120, 100016, 125497, 100033, 125498, 100025
+
+Expense Ratio Stats (%): {'min': 0.55, 'median': 1.425, 'mean': 1.237, 'max': 1.64}

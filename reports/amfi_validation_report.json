@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-12-31T05:39:15.377439+00:00",
+  "status": "complete",
+  "limitations": [],
+  "fund_master_file": "01_fund_master.csv",
+  "nav_history_file": "02_nav_history.csv",
+  "primary_comparison": {
+    "fund_master_code_column": "amfi_code",
+    "nav_history_code_column": "amfi_code",
+    "fund_master_total_rows": 40,
+    "nav_history_total_rows": 46000,
+    "fund_master_missing_codes": 0,
+    "nav_history_missing_codes": 0,
+    "fund_master_unique_codes": 40,
+    "nav_history_unique_codes": 40,
+    "matched_codes_count": 40,
+    "match_percentage": 100.0,
+    "in_fund_master_not_in_nav": [],
+    "in_nav_not_in_fund_master": []
+  },
+  "secondary_checks": {
+    "07_scheme_performance.csv": {
+      "code_column": "amfi_code",
+      "missing_codes": 0,
+      "unique_codes": 40,
+      "matched_with_fund_master": 40,
+      "coverage_of_fund_master_pct": 100.0,
+      "unmatched_in_dataset": [],
+      "fund_master_codes_not_in_dataset": []
+    },
+    "08_investor_transactions.csv": {
+      "code_column": "amfi_code",
+      "missing_codes": 0,
+      "unique_codes": 40,
+      "matched_with_fund_master": 40,
+      "coverage_of_fund_master_pct": 100.0,
+      "unmatched_in_dataset": [],
+      "fund_master_codes_not_in_dataset": []
+    },
+    "09_portfolio_holdings.csv": {
+      "code_column": "amfi_code",
+      "missing_codes": 0,
+      "unique_codes": 34,
+      "matched_with_fund_master": 34,
+      "coverage_of_fund_master_pct": 85.0,
+      "unmatched_in_dataset": [],
+      "fund_master_codes_not_in_dataset": [
+        "100025",
+        "101208",
+        "118636",
+        "119120",
+        "120507",
+        "120844"
+      ]
+    }
+  }
+}

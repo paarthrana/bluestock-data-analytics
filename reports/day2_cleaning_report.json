@@ -1,0 +1,263 @@
+{
+  "generated_at_utc": "2026-12-31T05:44:08.032045+00:00",
+  "raw_dir": "data/raw",
+  "processed_dir": "data/processed",
+  "datasets_processed": 11,
+  "datasets": [
+    {
+      "dataset": "01_fund_master.csv",
+      "output_file": "clean_fund_master.csv",
+      "source_rows": 40,
+      "cleaned_rows": 40,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "unmapped_live_mfapi_code": 34,
+        "expense_ratio_outside_0_1_to_2_5": 0
+      },
+      "transformations": [
+        "Trimmed string whitespace",
+        "Normalized amfi_code to trimmed string",
+        "Parsed launch_date to ISO YYYY-MM-DD",
+        "Coerced numeric fee/minimum columns",
+        "Added nullable live_mfapi_code bridge column for 6 verified MFAPI schemes"
+      ]
+    },
+    {
+      "dataset": "02_nav_history.csv",
+      "output_file": "clean_nav_history.csv",
+      "source_rows": 46000,
+      "cleaned_rows": 46000,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "non_positive_nav_rejected": 0,
+        "weekend_zero_placeholders_rejected": 0
+      },
+      "transformations": [
+        "Normalized amfi_code to trimmed string",
+        "Parsed dates to ISO YYYY-MM-DD",
+        "Coerced nav to numeric and enforced nav > 0",
+        "Sorted by (amfi_code, date)",
+        "Removed exact duplicates and quarantined conflicting duplicates",
+        "Added is_imputed indicator column",
+        "Expanded per-scheme calendar (freq='B') and forward-filled missing NAVs within scheme",
+        "Computed per-scheme daily_return_pct"
+      ]
+    },
+    {
+      "dataset": "03_aum_by_fund_house.csv",
+      "output_file": "clean_aum_by_fund_house.csv",
+      "source_rows": 90,
+      "cleaned_rows": 90,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "unit_mismatch_rows": 0
+      },
+      "transformations": [
+        "Trimmed fund_house strings",
+        "Parsed date to ISO YYYY-MM-DD",
+        "Verified unit consistency (aum_lakh_crore * 100000 == aum_crore)",
+        "Sorted by (date, fund_house)"
+      ]
+    },
+    {
+      "dataset": "04_monthly_sip_inflows.csv",
+      "output_file": "clean_monthly_sip_inflows.csv",
+      "source_rows": 48,
+      "cleaned_rows": 48,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 12,
+      "missing_after": 24,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "expected_baseline_null_yoy_rows": 12,
+        "note": "First 12 months (2022-01..2022-12) intentionally remain NULL for YoY growth."
+      },
+      "transformations": [
+        "Validated month format YYYY-MM and added month_date (YYYY-MM-01)",
+        "Coerced all numeric columns",
+        "Preserved 12 baseline YoY NULLs (not fabricated)",
+        "Added yoy_growth_pct_computed verification column"
+      ]
+    },
+    {
+      "dataset": "05_category_inflows.csv",
+      "output_file": "clean_category_inflows.csv",
+      "source_rows": 144,
+      "cleaned_rows": 144,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "negative_net_inflow_outflow_rows": 0
+      },
+      "transformations": [
+        "Validated month format YYYY-MM and added month_date",
+        "Trimmed category strings and coerced net_inflow_crore (negatives kept as valid net outflows)"
+      ]
+    },
+    {
+      "dataset": "06_industry_folio_count.csv",
+      "output_file": "clean_industry_folio_count.csv",
+      "source_rows": 21,
+      "cleaned_rows": 21,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "max_component_sum_rounding_diff_crore": 0.01
+      },
+      "transformations": [
+        "Validated month format YYYY-MM and added month_date",
+        "Coerced all folio columns to numeric and verified part-sum reconciliation"
+      ]
+    },
+    {
+      "dataset": "07_scheme_performance.csv",
+      "output_file": "clean_scheme_performance.csv",
+      "source_rows": 40,
+      "cleaned_rows": 40,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "expense_ratio_unit": "percentage_points (e.g. 1.54 = 1.54%)",
+        "expense_ratio_range_checked": "0.1% - 2.5%",
+        "expense_ratio_out_of_range": 0,
+        "negative_sharpe_ratio": 0,
+        "non_positive_aum": 0,
+        "iqr_3x_outliers_flagged_not_deleted": {
+          "beta": 6,
+          "sharpe_ratio": 5,
+          "sortino_ratio": 4,
+          "return_1yr_pct": 0,
+          "return_3yr_pct": 0,
+          "return_5yr_pct": 0
+        }
+      },
+      "transformations": [
+        "Renamed raw 'category' -> 'sub_category' to match 01_fund_master.csv semantics",
+        "Coerced all return/risk/ratio/AUM columns to numeric",
+        "Validated expense_ratio_pct units (percentage points) against 0.1%-2.5% range",
+        "Added non-destructive flags: expense_ratio_status, sharpe_status, is_statistical_outlier"
+      ]
+    },
+    {
+      "dataset": "08_investor_transactions.csv",
+      "output_file": "clean_investor_transactions.csv",
+      "source_rows": 32778,
+      "cleaned_rows": 32778,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "unknown_transaction_types": [],
+        "unknown_kyc_statuses": [],
+        "non_positive_amount_rows": 0,
+        "pending_kyc_rows": 2632,
+        "weekend_transaction_rows": 9231
+      },
+      "transformations": [
+        "Trimmed string whitespace",
+        "Standardized transaction_type via explicit mapping (SIP, Lumpsum, Redemption); unknowns rejected/reported",
+        "Validated kyc_status against explicit enum (Verified, Pending); unknowns rejected/reported",
+        "Validated amount_inr > 0",
+        "Standardized transaction_date to ISO YYYY-MM-DD",
+        "Removed exact duplicates and assigned deterministic surrogate tx_id"
+      ]
+    },
+    {
+      "dataset": "09_portfolio_holdings.csv",
+      "output_file": "clean_portfolio_holdings.csv",
+      "source_rows": 322,
+      "cleaned_rows": 322,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "scheme_weight_sum_min_pct": 99.98,
+        "scheme_weight_sum_max_pct": 100.02
+      },
+      "transformations": [
+        "Trimmed string whitespace and normalized amfi_code",
+        "Parsed portfolio_date to ISO YYYY-MM-DD",
+        "Validated weight_pct > 0, current_price_inr > 0, market_value_cr >= 0"
+      ]
+    },
+    {
+      "dataset": "10_benchmark_indices.csv",
+      "output_file": "clean_benchmark_indices.csv",
+      "source_rows": 8050,
+      "cleaned_rows": 8050,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 0,
+      "imputed_rows": 0,
+      "flagged_anomalies": {},
+      "transformations": [
+        "Parsed date to ISO YYYY-MM-DD and trimmed index_name",
+        "Validated close_value > 0",
+        "Computed per-index daily_return_pct"
+      ]
+    },
+    {
+      "dataset": "data/raw/live_nav/*.csv (6 verified MFAPI schemes)",
+      "output_file": "clean_live_nav.csv",
+      "source_rows": 25993,
+      "cleaned_rows": 25992,
+      "exact_duplicates_removed": 0,
+      "conflicting_duplicates": 0,
+      "missing_before": 0,
+      "missing_after": 0,
+      "rejected_rows": 1,
+      "imputed_rows": 0,
+      "flagged_anomalies": {
+        "non_positive_nav_rejected": 1,
+        "weekend_zero_placeholders_rejected": 1
+      },
+      "transformations": [
+        "Normalized amfi_code to trimmed string",
+        "Parsed dates to ISO YYYY-MM-DD",
+        "Coerced nav to numeric and enforced nav > 0",
+        "Sorted by (amfi_code, date)",
+        "Removed exact duplicates and quarantined conflicting duplicates",
+        "Added is_imputed indicator column",
+        "Computed per-scheme daily_return_pct"
+      ],
+      "rejected_file": "rejected_live_nav.csv"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+conda-env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.yaml
+secrets.yml
+
+# Local databases (commit sql/schema.sql instead)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary & OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated processed outputs (keep directory structure)
+data/processed/*.csv
+data/processed/*.parquet
+!data/processed/.gitkeep
+
+# Optional: live-fetched raw API snapshots (uncomment if you prefer not to commit them)
+# data/raw/live_nav/*.csv
+
+# Note on original/confidential datasets:
+# If any dataset in data/raw/ or repo root is restricted from public redistribution,
+# add its filename pattern below before pushing to a public GitHub repository.
+# data/raw/*.csv
+# /*.csv
+# /*.pdf
