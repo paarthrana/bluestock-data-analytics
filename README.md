@@ -91,6 +91,7 @@ bluestock-data-analytics/
    ```bash
    pip install -r requirements.txt
    ```
+   > **Compatibility note:** `requirements.txt` pins `reportlab>=4.0,<5`, `streamlit>=1.35,<2`, `pandas>=2.0,<3`, and `pillow>=10,<13` so all D1–D7 scripts, the Streamlit dashboard, PDF report builder, and PPTX builder install cleanly in a single environment (avoiding the `reportlab 5.2.0` ↔ `streamlit 1.51.0` Pillow conflict). Run database/notebook/dashboard scripts using your configured venv or `/opt/anaconda3/bin/python3`.
 
 ---
 
@@ -197,7 +198,9 @@ All 6 target codes were independently verified against `https://api.mfapi.in/mf/
 - [x] Data quality, fund master, AMFI validation, live fetch, MFAPI search evidence, and scheme correction reports generated in `reports/`
 - [x] Day 1 companion notebook created at `notebooks/01_day1_exploration.ipynb`
 - [x] Day 2: Reusable data cleaning pipeline (`src/data_cleaning.py`), SQLite star schema (`database/schema.sql`), loader (`src/database_loader.py`), 10 analytical SQL queries (`sql/queries.sql`), data dictionary (`docs/data_dictionary.md`), 19/19 tests passing, and reports (`reports/day2_*.md/json`)
-- [ ] Day 3–7: EDA, performance/risk metrics, BI dashboard, advanced analytics, final report & presentation
+- [x] Day 3–4 & Dashboard (`D3`, `D4`, `D5` partial): Performance analytics + revised Alpha-excluded scorecard, 17-chart EDA notebook, interactive Streamlit + Plotly 4-page dashboard + PDF/PNG exports (native `.pbix` pending Windows Power BI Desktop)
+- [x] Day 6 (`D6` — 10%): Historical VaR/CVaR (`src/risk_analytics.py`), investor cohort/segmentation (`src/investor_cohort_analysis.py`), peer-grouped rule-based recommender (`src/fund_recommender.py`), 3 executed notebooks (`05_`, `06_`, `07_`), and `reports/day6_advanced_analytics_report.md`
+- [ ] Day 7 (`D7` — 15%): Final consolidated report (`Final_Report.pdf`) & presentation (`Presentation.pptx`)
 
 ---
 
